@@ -1,0 +1,198 @@
+/* ---------- Variables: change colors here ---------- */
+:root {
+  --bg: #ffffff;
+  --bg-alt: #f3f5f8;
+  --text: #1c1f26;
+  --muted: #5b6270;
+  --accent: #1f5eff;
+  --dark: #12172b;
+  --border: #dfe3ea;
+}
+
+/* ---------- Reset and base ---------- */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--bg);
+}
+
+h1, h2, h3 { line-height: 1.2; }
+a { color: var(--accent); }
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+/* ---------- Header / navigation ---------- */
+.site-header {
+  background: var(--dark);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding-top: 0.9rem;
+  padding-bottom: 0.9rem;
+}
+
+.logo {
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  font-size: 1.1rem;
+}
+
+.site-header nav a {
+  color: #cfd6ea;
+  text-decoration: none;
+  margin-left: 1.2rem;
+}
+
+.site-header nav a:hover { color: #fff; }
+
+/* ---------- Hero ---------- */
+.hero {
+  background: var(--dark);
+  color: #fff;
+  padding: 4rem 0 4.5rem;
+}
+
+.hero h1 { font-size: 2.4rem; margin: 0 0 0.8rem; }
+.lead { font-size: 1.15rem; max-width: 640px; color: #cfd6ea; }
+
+.btn {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.7rem 1.4rem;
+  background: var(--accent);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.btn:hover { opacity: 0.9; }
+
+/* ---------- Sections ---------- */
+.section { padding: 3.5rem 0; }
+.section.alt { background: var(--bg-alt); }
+.section h2 { margin-top: 0; font-size: 1.7rem; }
+
+/* ---------- Project cards ---------- */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-image {
+  height: 170px;
+  background: linear-gradient(135deg, #dfe6f5, #c3cfe8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card-body { padding: 1.1rem 1.2rem 1.3rem; }
+.card-body h3 { margin: 0 0 0.3rem; }
+.role { color: var(--muted); font-size: 0.9rem; margin: 0 0 0.6rem; }
+.card-link { font-weight: 600; text-decoration: none; }
+.card-link:hover { text-decoration: underline; }
+
+/* ---------- Skills ---------- */
+.skills {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.skills li {
+  background: #fff;
+  border: 1px solid var(--border);
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.95rem;
+}
+
+/* ---------- Project detail page ---------- */
+.project-page { padding: 3rem 0; }
+.project-page h1 { margin-top: 0; }
+.project-page h2 { margin-top: 2.2rem; }
+.back-link { display: inline-block; margin-bottom: 1rem; text-decoration: none; }
+
+.project-page img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.table-wrap { overflow-x: auto; }
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1rem 0;
+}
+
+th, td {
+  border: 1px solid var(--border);
+  padding: 0.6rem 0.8rem;
+  text-align: left;
+}
+
+th { background: var(--bg-alt); }
+
+.note {
+  background: var(--bg-alt);
+  border-left: 4px solid var(--accent);
+  padding: 0.8rem 1rem;
+  border-radius: 4px;
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  background: var(--dark);
+  color: #cfd6ea;
+  padding: 1.5rem 0;
+  text-align: center;
+}
+
+.site-footer p { margin: 0; }
+
+/* ---------- Small screens ---------- */
+@media (max-width: 600px) {
+  .hero h1 { font-size: 1.9rem; }
+  .site-header nav a { margin-left: 0; margin-right: 1rem; }
+}
